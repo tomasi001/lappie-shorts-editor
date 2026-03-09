@@ -36,6 +36,24 @@ yarn-error.log*
 # vercel
 .vercel
 
+# projects runtime data
+/projects/*/
+!/projects/.gitkeep
+
+# python
+/venv/
+__pycache__/
+*.pyc
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# video/audio output and analysis cache — never commit media files
+/output/
+/analysis/
+
+# temp files
+/temp_remaining/
+*.tmp_audio.wav
+.polish_temp/
